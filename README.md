@@ -8,28 +8,28 @@
 
 # Flame Story · CoopSave
 
-Завантаження світу хоста, повернення до останньої точки збереження та спільні позначки для групи.
+Load the host’s world, regroup at a save point and share waypoints with other players.
 
-**[Завантажити всі 4 моди](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [Лише CoopSave](https://github.com/k4d3in0sl4v/FlameStory-CoopSave/raw/refs/heads/main/downloads/FlameStory-CoopSave.zip) &nbsp; · &nbsp; [Контрольні суми](downloads/SHA256SUMS.txt)
+**[Download all four mods](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [CoopSave only](https://github.com/k4d3in0sl4v/FlameStory-CoopSave/raw/refs/heads/main/downloads/FlameStory-CoopSave.zip) &nbsp; · &nbsp; [Checksums](downloads/SHA256SUMS.txt)
 
-> **Сумісність** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · протокол 67
+> **Compatibility** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · Protocol 67
 
-## Встановлення
+## Installation
 
-Для першого встановлення виберіть **усі 4 моди**. Окремий ZIP призначений для оновлення компонента. Меню потребує MoonLoader з Lua 5.1, CoopHub, CoopSave і CoopChaos одночасно.
+For a first installation, choose **Download all four mods**. Use the individual ZIP to update this component. The menu requires MoonLoader with Lua 5.1 and all three modules installed together — CoopHub, CoopSave and CoopChaos.
 
-Закрийте гру, зробіть резервну копію й розпакуйте ZIP у папку з `gta-sa.exe` на кожному ПК. 
+Close the game, back up the files you’ll replace and extract the ZIP into the folder containing `gta-sa.exe` on every PC.
 
-## Як користуватися
+## Using CoopSave
 
-- **F6** відкриває меню збережень за стандартних налаштувань. Завантаження спільного світу запускає хост.
-- У меню **CoopHub** можна повернути групу до останньої відомої точки ручного збереження. Переміщення не відновлює попередній стан місії.
-- Перед виходом збережіть гру вручну. Мережева синхронізація не створює копію сейва в особистих слотах кожного гостя.
+- Press **F6** to open the save menu with the default controls. The host initiates a shared world load.
+- Use **CoopHub** to bring the group back to the last known manual save location. Moving the group there keeps the current mission state.
+- Save manually before quitting. Network updates do not copy the host’s save into each guest’s personal slots.
 
-### Перевірка
+## Check the connection
 
-У `CoopSave/status.log` шукайте `Ready, channel 248`. Якщо канал зайнятий, перевірте, чи не завантажується друга копія модуля.
+Look for `Ready, channel 248` in `CoopSave/status.log`. If the channel is busy, check whether a second copy of the module is running.
 
 ---
 
-[Файли для гри](install/) · [Вихідний код](src/) · [Архів першої публікації](archive/)
+[Game files](install/) · [Source code](src/) · [Original release archive](archive/)
